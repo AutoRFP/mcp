@@ -1,0 +1,14 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "autorfp",
+  "version": "1.0.0",
+  "description": "Connect AI assistants to your AutoRFP.ai workspace: search projects, requirements, the content library and tags, plus skills that audit the library.",
+  "author": {
+    "name": "AutoRFP.ai",
+    "url": "https://autorfp.ai"
+  },
+  "homepage": "https://autorfp.ai",
+  "repository": "https://github.com/AutoRFP/mcp",
+  "license": "MIT",
+  "keywords": ["rfp", "proposals", "content-library", "autorfp", "mcp"]
+}
