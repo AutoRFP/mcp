@@ -1,6 +1,6 @@
 # AutoRFP.ai — MCP Server
 
-The Model Context Protocol (MCP) server that lets AI assistants like Claude and ChatGPT connect directly to your AutoRFP.ai workspace. Ask questions about your RFP projects, search your approved content library, and check requirement status without leaving the chat.
+The Model Context Protocol (MCP) server that lets AI assistants like Claude and ChatGPT connect directly to your AutoRFP.ai workspace. Ask questions about your RFP projects, search your approved content library, and check requirement status without leaving the chat. AutoRFP.ai is an [AI RFP Software](https://autorfp.ai/) that helps enterprises respond to RFPs, DDQs and security questionnaires with high quality responses with source-backed answers.
 
 This repo holds the public `server.json` manifest (for the MCP registry) and is also packaged as an [Open Plugins](https://open-plugins.com) plugin. The server itself is hosted by AutoRFP.ai.
 
