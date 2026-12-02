@@ -2,7 +2,7 @@
 
 The Model Context Protocol (MCP) server that lets AI assistants like Claude and ChatGPT connect directly to your AutoRFP.ai workspace. Ask questions about your RFP projects, search your approved content library, and check requirement status without leaving the chat.
 
-This repo holds the public `server.json` manifest. The server itself is hosted by AutoRFP.ai.
+This repo holds the public `server.json` manifest (for the MCP registry) and is also packaged as an [Open Plugins](https://open-plugins.com) plugin. The server itself is hosted by AutoRFP.ai.
 
 ## What it does
 
@@ -28,6 +28,18 @@ AutoRFP.ai runs three regional MCP endpoints. Pick the one that matches your Aut
 | US | `https://api.us.autorfp.ai/mcp` |
 
 If you do not know your region, check the URL you log in with, or ask your AutoRFP.ai admin.
+
+## Install as a plugin
+
+This repo follows the [Open Plugins](https://open-plugins.com) standard, so plugin directories and compatible agents can install it straight from GitHub. The plugin contains:
+
+| File | What it holds |
+| --- | --- |
+| `plugin.json` | Plugin manifest (name, version, description) |
+| `mcp.json` | The AutoRFP.ai MCP server connection |
+| `skills/` | Skills that work against the MCP, such as `content-library-contradictions` |
+
+`mcp.json` points at the **APAC** endpoint (`https://api.autorfp.ai/mcp`). If your workspace is in the EU or US region, change the `url` in `mcp.json` to `https://api.eu.autorfp.ai/mcp` or `https://api.us.autorfp.ai/mcp` after installing.
 
 ## Setup
 
